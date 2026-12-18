@@ -1,0 +1,26 @@
+{
+  "name": "pencil-elementplus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Element Plus stencil collection for Pencil, generated from official Element Plus design variables and icon sources.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "extract:tokens": "node scripts/extract-tokens.mjs node_modules/element-plus",
+    "extract:icons": "node scripts/extract-icons.mjs node_modules/@element-plus/icons-vue",
+    "build": "node scripts/build.mjs",
+    "icons": "node scripts/render-icons.mjs",
+    "build:all": "npm run extract:tokens && npm run extract:icons && npm run build && npm run icons && npm run validate",
+    "validate": "node scripts/validate.mjs",
+    "export:showcase": "node scripts/export_showcase_epgz.mjs examples/element-plus-showcase.epgz"
+  },
+  "devDependencies": {
+    "@element-plus/icons-vue": "2.3.2",
+    "element-plus": "2.14.10",
+    "playwright": "^1.55.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+
